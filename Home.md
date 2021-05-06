@@ -27,7 +27,7 @@ Welcome to the SoftwareDocumentation wiki!
 # My Passtime Projects
 <div align="left">
       <a href="https://www.youtube.com/watch?v=sKDutc8-C14">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/sKDutc8-C14/0.jpg" style="width:100%;">
       </a>
 </div>
 
