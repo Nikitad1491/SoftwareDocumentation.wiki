@@ -11,6 +11,8 @@ Welcome to the SoftwareDocumentation wiki!
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+![This is DDLC reference Image](https://github.com/Nikitad1491/SoftwareDocumentation/blob/main/DDLC.png)
+
 
 
 
